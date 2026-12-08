@@ -84,3 +84,7 @@ the user must take a Streamlit dashboard screenshot on their own machine.
 ## License
 
 MIT — see `LICENSE`.
+
+## Contact
+
+Questions or opportunities: akhil.cyg@gmail.com
