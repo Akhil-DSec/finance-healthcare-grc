@@ -1,8 +1,8 @@
 # Ownership
 
-This project was built by Akhil Reddy Bade as a portfolio lab project.
+This project was built by Akhil Reddy as a portfolio lab project.
 
-- **Author:** Akhil Reddy Bade (GitHub: Akhil-DSec)
+- **Author:** Akhil Reddy (GitHub: Akhil-DSec)
 - **Built:** 2026-12-07
 - **Purpose:** Demonstrate sector-specific GRC work for financial services
   and healthcare — framework mapping, risk scoring, BAA tracking, audit

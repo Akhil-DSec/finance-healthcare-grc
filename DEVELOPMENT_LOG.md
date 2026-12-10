@@ -31,5 +31,5 @@
 - Wrote docs: README, ARCHITECTURE, INSTALLATION, TECHNICAL, TEST_CASES,
   TEST_RESULTS, LIMITATIONS, FUTURE, OWNERSHIP, INTERVIEW_PREP, RESUME,
   LINKEDIN.
-- Local git repo initialised; author Akhil Reddy Bade <badeakhil.k@gmail.com>.
+- Local git repo initialised; author Akhil Reddy <badeakhil.k@gmail.com>.
   Not pushed to GitHub (parent handles that).
